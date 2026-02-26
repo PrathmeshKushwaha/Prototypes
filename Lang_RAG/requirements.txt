@@ -1,0 +1,14 @@
+langchain
+langchain-core
+langchain-community
+langchain-qdrant
+langchain-huggingface
+
+qdrant-client
+sentence-transformers
+
+flashrank
+pysqlite3
+
+pypdf
+rank-bm25

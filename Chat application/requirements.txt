@@ -1,0 +1,5 @@
+gradio
+requests
+gspread
+google-auth
+python-dotenv

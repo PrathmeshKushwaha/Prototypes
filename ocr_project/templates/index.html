@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Local OCR</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        #output { background: #f4f4f4; padding: 15px; border-radius: 5px; white-space: pre-wrap; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <h1>Local DocTR OCR</h1>
+    <input type="file" id="fileInput">
+    <button onclick="uploadFile()">Extract & Save</button>
+
+    <div id="output">Output will appear here...</div>
+
+    <script>
+        async function uploadFile() {
+            const fileInput = document.getElementById('fileInput');
+            if (fileInput.files.length === 0) return alert("Select a file!");
+
+            const formData = new FormData();
+            formData.append('file', fileInput.files[0]);
+
+            document.getElementById('output').innerText = "Processing locally...";
+
+            const response = await fetch('/upload', { method: 'POST', body: formData });
+            const data = await response.json();
+
+            document.getElementById('output').innerText = 
+                `Saved to JSON!\n\nExtracted Text:\n${data.text}`;
+        }
+    </script>
+</body>
+</html>

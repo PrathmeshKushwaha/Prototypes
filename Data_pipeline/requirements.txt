@@ -1,0 +1,6 @@
+requests
+python-dotenv
+pandas
+dash
+plotly
+urllib3

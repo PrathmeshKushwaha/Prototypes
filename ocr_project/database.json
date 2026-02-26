@@ -1,0 +1,1530 @@
+[
+    {
+        "filename": "Screenshot from 2026-02-03 08-36-51.png",
+        "extracted_text": "master \nP 2 Branches \nOTags \nGO to file \nswitch branches/tags \nX \nFind or create a branch... \nConfig File commit \nBranches \nTags \nconfig File commit \nmaster \ndefault \nConfig File commit \ncommiting-Drancn-1 \nView all branches",
+        "full_details": {
+            "pages": [
+                {
+                    "page_idx": 0,
+                    "dimensions": [
+                        366,
+                        663
+                    ],
+                    "orientation": {
+                        "value": null,
+                        "confidence": null
+                    },
+                    "language": {
+                        "value": null,
+                        "confidence": null
+                    },
+                    "blocks": [
+                        {
+                            "geometry": [
+                                [
+                                    0.09765625,
+                                    0.08781858350409838
+                                ],
+                                [
+                                    0.8759765625,
+                                    0.8308065445696722
+                                ]
+                            ],
+                            "objectness_score": 0.7977413300311926,
+                            "lines": [
+                                {
+                                    "geometry": [
+                                        [
+                                            0.130859375,
+                                            0.09843269723360654
+                                        ],
+                                        [
+                                            0.2021484375,
+                                            0.13027503842213117
+                                        ]
+                                    ],
+                                    "objectness_score": 0.8151404857635498,
+                                    "words": [
+                                        {
+                                            "value": "master",
+                                            "confidence": 0.8254644870758057,
+                                            "geometry": [
+                                                [
+                                                    0.130859375,
+                                                    0.09843269723360654
+                                                ],
+                                                [
+                                                    0.2021484375,
+                                                    0.13027503842213117
+                                                ]
+                                            ],
+                                            "objectness_score": 0.8151404857635498,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "geometry": [
+                                        [
+                                            0.2783203125,
+                                            0.09312564036885246
+                                        ],
+                                        [
+                                            0.421875,
+                                            0.13204405737704916
+                                        ]
+                                    ],
+                                    "objectness_score": 0.793798824151357,
+                                    "words": [
+                                        {
+                                            "value": "P",
+                                            "confidence": 0.7537355422973633,
+                                            "geometry": [
+                                                [
+                                                    0.2783203125,
+                                                    0.09312564036885246
+                                                ],
+                                                [
+                                                    0.2978515625,
+                                                    0.12496798155737704
+                                                ]
+                                            ],
+                                            "objectness_score": 0.7528625130653381,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        },
+                                        {
+                                            "value": "2",
+                                            "confidence": 0.9996926784515381,
+                                            "geometry": [
+                                                [
+                                                    0.3095703125,
+                                                    0.0948946593237705
+                                                ],
+                                                [
+                                                    0.328125,
+                                                    0.13204405737704916
+                                                ]
+                                            ],
+                                            "objectness_score": 0.7449455261230469,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        },
+                                        {
+                                            "value": "Branches",
+                                            "confidence": 0.9959437251091003,
+                                            "geometry": [
+                                                [
+                                                    0.3310546875,
+                                                    0.09666367827868855
+                                                ],
+                                                [
+                                                    0.421875,
+                                                    0.12850601946721313
+                                                ]
+                                            ],
+                                            "objectness_score": 0.883588433265686,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "geometry": [
+                                        [
+                                            0.4677734375,
+                                            0.08781858350409838
+                                        ],
+                                        [
+                                            0.5390625,
+                                            0.14619620901639346
+                                        ]
+                                    ],
+                                    "objectness_score": 0.5904223322868347,
+                                    "words": [
+                                        {
+                                            "value": "OTags",
+                                            "confidence": 0.8281853199005127,
+                                            "geometry": [
+                                                [
+                                                    0.4677734375,
+                                                    0.08781858350409838
+                                                ],
+                                                [
+                                                    0.5390625,
+                                                    0.14619620901639346
+                                                ]
+                                            ],
+                                            "objectness_score": 0.5904223322868347,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "geometry": [
+                                        [
+                                            0.7841796875,
+                                            0.09312564036885246
+                                        ],
+                                        [
+                                            0.8759765625,
+                                            0.13027503842213117
+                                        ]
+                                    ],
+                                    "objectness_score": 0.8219517469406128,
+                                    "words": [
+                                        {
+                                            "value": "GO",
+                                            "confidence": 0.9889408946037292,
+                                            "geometry": [
+                                                [
+                                                    0.7841796875,
+                                                    0.0948946593237705
+                                                ],
+                                                [
+                                                    0.814453125,
+                                                    0.13027503842213117
+                                                ]
+                                            ],
+                                            "objectness_score": 0.8393062949180603,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        },
+                                        {
+                                            "value": "to",
+                                            "confidence": 0.9997414946556091,
+                                            "geometry": [
+                                                [
+                                                    0.8173828125,
+                                                    0.09666367827868855
+                                                ],
+                                                [
+                                                    0.83984375,
+                                                    0.13027503842213117
+                                                ]
+                                            ],
+                                            "objectness_score": 0.8013115525245667,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        },
+                                        {
+                                            "value": "file",
+                                            "confidence": 0.7175881266593933,
+                                            "geometry": [
+                                                [
+                                                    0.84375,
+                                                    0.09312564036885246
+                                                ],
+                                                [
+                                                    0.8759765625,
+                                                    0.13027503842213117
+                                                ]
+                                            ],
+                                            "objectness_score": 0.8252373933792114,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "geometry": [
+                                        [
+                                            0.099609375,
+                                            0.2151879482581967
+                                        ],
+                                        [
+                                            0.326171875,
+                                            0.2558753842213115
+                                        ]
+                                    ],
+                                    "objectness_score": 0.7866097390651703,
+                                    "words": [
+                                        {
+                                            "value": "switch",
+                                            "confidence": 0.5096486806869507,
+                                            "geometry": [
+                                                [
+                                                    0.099609375,
+                                                    0.2151879482581967
+                                                ],
+                                                [
+                                                    0.1689453125,
+                                                    0.24879930840163933
+                                                ]
+                                            ],
+                                            "objectness_score": 0.8020003437995911,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        },
+                                        {
+                                            "value": "branches/tags",
+                                            "confidence": 0.4737608730792999,
+                                            "geometry": [
+                                                [
+                                                    0.17578125,
+                                                    0.21695696721311475
+                                                ],
+                                                [
+                                                    0.326171875,
+                                                    0.2558753842213115
+                                                ]
+                                            ],
+                                            "objectness_score": 0.7712191343307495,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "geometry": [
+                                        [
+                                            0.5146484375,
+                                            0.22049500512295084
+                                        ],
+                                        [
+                                            0.529296875,
+                                            0.2452612704918033
+                                        ]
+                                    ],
+                                    "objectness_score": 0.7516978979110718,
+                                    "words": [
+                                        {
+                                            "value": "X",
+                                            "confidence": 0.952523410320282,
+                                            "geometry": [
+                                                [
+                                                    0.5146484375,
+                                                    0.22049500512295084
+                                                ],
+                                                [
+                                                    0.529296875,
+                                                    0.2452612704918033
+                                                ]
+                                            ],
+                                            "objectness_score": 0.7516978979110718,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "geometry": [
+                                        [
+                                            0.13671875,
+                                            0.32309810450819676
+                                        ],
+                                        [
+                                            0.3818359375,
+                                            0.3602475025614754
+                                        ]
+                                    ],
+                                    "objectness_score": 0.7915193319320679,
+                                    "words": [
+                                        {
+                                            "value": "Find",
+                                            "confidence": 0.8765836358070374,
+                                            "geometry": [
+                                                [
+                                                    0.13671875,
+                                                    0.32309810450819676
+                                                ],
+                                                [
+                                                    0.1796875,
+                                                    0.3584784836065574
+                                                ]
+                                            ],
+                                            "objectness_score": 0.8269187211990356,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        },
+                                        {
+                                            "value": "or",
+                                            "confidence": 0.9977408647537231,
+                                            "geometry": [
+                                                [
+                                                    0.18359375,
+                                                    0.3301741803278688
+                                                ],
+                                                [
+                                                    0.208984375,
+                                                    0.3602475025614754
+                                                ]
+                                            ],
+                                            "objectness_score": 0.7997675538063049,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        },
+                                        {
+                                            "value": "create",
+                                            "confidence": 0.9985002279281616,
+                                            "geometry": [
+                                                [
+                                                    0.2119140625,
+                                                    0.3266361424180328
+                                                ],
+                                                [
+                                                    0.275390625,
+                                                    0.3584784836065574
+                                                ]
+                                            ],
+                                            "objectness_score": 0.8243089318275452,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        },
+                                        {
+                                            "value": "a",
+                                            "confidence": 0.8988127112388611,
+                                            "geometry": [
+                                                [
+                                                    0.279296875,
+                                                    0.3301741803278688
+                                                ],
+                                                [
+                                                    0.2919921875,
+                                                    0.3602475025614754
+                                                ]
+                                            ],
+                                            "objectness_score": 0.7498989701271057,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        },
+                                        {
+                                            "value": "branch...",
+                                            "confidence": 0.8362553715705872,
+                                            "geometry": [
+                                                [
+                                                    0.2978515625,
+                                                    0.32486712346311475
+                                                ],
+                                                [
+                                                    0.3818359375,
+                                                    0.3584784836065574
+                                                ]
+                                            ],
+                                            "objectness_score": 0.7567024827003479,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "geometry": [
+                                        [
+                                            0.6396484375,
+                                            0.38324474897540983
+                                        ],
+                                        [
+                                            0.830078125,
+                                            0.4310082607581967
+                                        ]
+                                    ],
+                                    "objectness_score": 0.8091408610343933,
+                                    "words": [
+                                        {
+                                            "value": "Config",
+                                            "confidence": 0.5223304629325867,
+                                            "geometry": [
+                                                [
+                                                    0.6396484375,
+                                                    0.38324474897540983
+                                                ],
+                                                [
+                                                    0.708984375,
+                                                    0.4310082607581967
+                                                ]
+                                            ],
+                                            "objectness_score": 0.7932378053665161,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        },
+                                        {
+                                            "value": "File",
+                                            "confidence": 0.751128077507019,
+                                            "geometry": [
+                                                [
+                                                    0.7138671875,
+                                                    0.38324474897540983
+                                                ],
+                                                [
+                                                    0.7490234375,
+                                                    0.4203941470286885
+                                                ]
+                                            ],
+                                            "objectness_score": 0.8536531925201416,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        },
+                                        {
+                                            "value": "commit",
+                                            "confidence": 0.9831268787384033,
+                                            "geometry": [
+                                                [
+                                                    0.75390625,
+                                                    0.3850137679303279
+                                                ],
+                                                [
+                                                    0.830078125,
+                                                    0.4186251280737705
+                                                ]
+                                            ],
+                                            "objectness_score": 0.7805315852165222,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "geometry": [
+                                        [
+                                            0.1083984375,
+                                            0.43985335553278687
+                                        ],
+                                        [
+                                            0.19921875,
+                                            0.4734647156762295
+                                        ]
+                                    ],
+                                    "objectness_score": 0.7350870370864868,
+                                    "words": [
+                                        {
+                                            "value": "Branches",
+                                            "confidence": 0.9639192819595337,
+                                            "geometry": [
+                                                [
+                                                    0.1083984375,
+                                                    0.43985335553278687
+                                                ],
+                                                [
+                                                    0.19921875,
+                                                    0.4734647156762295
+                                                ]
+                                            ],
+                                            "objectness_score": 0.7350870370864868,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "geometry": [
+                                        [
+                                            0.236328125,
+                                            0.43985335553278687
+                                        ],
+                                        [
+                                            0.2841796875,
+                                            0.4840788294057377
+                                        ]
+                                    ],
+                                    "objectness_score": 0.8179375529289246,
+                                    "words": [
+                                        {
+                                            "value": "Tags",
+                                            "confidence": 0.973787784576416,
+                                            "geometry": [
+                                                [
+                                                    0.236328125,
+                                                    0.43985335553278687
+                                                ],
+                                                [
+                                                    0.2841796875,
+                                                    0.4840788294057377
+                                                ]
+                                            ],
+                                            "objectness_score": 0.8179375529289246,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "geometry": [
+                                        [
+                                            0.6396484375,
+                                            0.4946929431352459
+                                        ],
+                                        [
+                                            0.830078125,
+                                            0.5442254738729508
+                                        ]
+                                    ],
+                                    "objectness_score": 0.8286102612813314,
+                                    "words": [
+                                        {
+                                            "value": "config",
+                                            "confidence": 0.9401794075965881,
+                                            "geometry": [
+                                                [
+                                                    0.6396484375,
+                                                    0.4964619620901639
+                                                ],
+                                                [
+                                                    0.708984375,
+                                                    0.5442254738729508
+                                                ]
+                                            ],
+                                            "objectness_score": 0.7903629541397095,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        },
+                                        {
+                                            "value": "File",
+                                            "confidence": 0.751128077507019,
+                                            "geometry": [
+                                                [
+                                                    0.7138671875,
+                                                    0.4946929431352459
+                                                ],
+                                                [
+                                                    0.7490234375,
+                                                    0.5318423411885246
+                                                ]
+                                            ],
+                                            "objectness_score": 0.8445084095001221,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        },
+                                        {
+                                            "value": "commit",
+                                            "confidence": 0.9831268787384033,
+                                            "geometry": [
+                                                [
+                                                    0.75390625,
+                                                    0.4964619620901639
+                                                ],
+                                                [
+                                                    0.830078125,
+                                                    0.5300733222336066
+                                                ]
+                                            ],
+                                            "objectness_score": 0.8509594202041626,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "geometry": [
+                                        [
+                                            0.123046875,
+                                            0.5707607581967213
+                                        ],
+                                        [
+                                            0.1943359375,
+                                            0.6026030993852459
+                                        ]
+                                    ],
+                                    "objectness_score": 0.8455164432525635,
+                                    "words": [
+                                        {
+                                            "value": "master",
+                                            "confidence": 0.8688235878944397,
+                                            "geometry": [
+                                                [
+                                                    0.123046875,
+                                                    0.5707607581967213
+                                                ],
+                                                [
+                                                    0.1943359375,
+                                                    0.6026030993852459
+                                                ]
+                                            ],
+                                            "objectness_score": 0.8455164432525635,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "geometry": [
+                                        [
+                                            0.462890625,
+                                            0.5689917392418032
+                                        ],
+                                        [
+                                            0.525390625,
+                                            0.6026030993852459
+                                        ]
+                                    ],
+                                    "objectness_score": 0.798584520816803,
+                                    "words": [
+                                        {
+                                            "value": "default",
+                                            "confidence": 0.9806501865386963,
+                                            "geometry": [
+                                                [
+                                                    0.462890625,
+                                                    0.5689917392418032
+                                                ],
+                                                [
+                                                    0.525390625,
+                                                    0.6026030993852459
+                                                ]
+                                            ],
+                                            "objectness_score": 0.798584520816803,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "geometry": [
+                                        [
+                                            0.6396484375,
+                                            0.60791015625
+                                        ],
+                                        [
+                                            0.830078125,
+                                            0.6556736680327868
+                                        ]
+                                    ],
+                                    "objectness_score": 0.8345984816551208,
+                                    "words": [
+                                        {
+                                            "value": "Config",
+                                            "confidence": 0.5223304629325867,
+                                            "geometry": [
+                                                [
+                                                    0.6396484375,
+                                                    0.60791015625
+                                                ],
+                                                [
+                                                    0.708984375,
+                                                    0.6556736680327868
+                                                ]
+                                            ],
+                                            "objectness_score": 0.808834433555603,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        },
+                                        {
+                                            "value": "File",
+                                            "confidence": 0.9640073776245117,
+                                            "geometry": [
+                                                [
+                                                    0.71484375,
+                                                    0.60791015625
+                                                ],
+                                                [
+                                                    0.7490234375,
+                                                    0.6450595543032787
+                                                ]
+                                            ],
+                                            "objectness_score": 0.8157642483711243,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        },
+                                        {
+                                            "value": "commit",
+                                            "confidence": 0.9831268787384033,
+                                            "geometry": [
+                                                [
+                                                    0.75390625,
+                                                    0.609679175204918
+                                                ],
+                                                [
+                                                    0.830078125,
+                                                    0.6415215163934427
+                                                ]
+                                            ],
+                                            "objectness_score": 0.8791967630386353,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "geometry": [
+                                        [
+                                            0.1240234375,
+                                            0.6574426869877049
+                                        ],
+                                        [
+                                            0.3212890625,
+                                            0.6963611039959017
+                                        ]
+                                    ],
+                                    "objectness_score": 0.7890884876251221,
+                                    "words": [
+                                        {
+                                            "value": "commiting-Drancn-1",
+                                            "confidence": 0.6166023512681326,
+                                            "geometry": [
+                                                [
+                                                    0.1240234375,
+                                                    0.6574426869877049
+                                                ],
+                                                [
+                                                    0.3212890625,
+                                                    0.6963611039959017
+                                                ]
+                                            ],
+                                            "objectness_score": 0.7890884876251221,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "geometry": [
+                                        [
+                                            0.09765625,
+                                            0.7918881275614754
+                                        ],
+                                        [
+                                            0.2705078125,
+                                            0.8308065445696722
+                                        ]
+                                    ],
+                                    "objectness_score": 0.7956241567929586,
+                                    "words": [
+                                        {
+                                            "value": "View",
+                                            "confidence": 0.9864582419395447,
+                                            "geometry": [
+                                                [
+                                                    0.09765625,
+                                                    0.7936571465163935
+                                                ],
+                                                [
+                                                    0.1474609375,
+                                                    0.8290375256147541
+                                                ]
+                                            ],
+                                            "objectness_score": 0.7221360206604004,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        },
+                                        {
+                                            "value": "all",
+                                            "confidence": 0.6480960845947266,
+                                            "geometry": [
+                                                [
+                                                    0.150390625,
+                                                    0.7918881275614754
+                                                ],
+                                                [
+                                                    0.17578125,
+                                                    0.8308065445696722
+                                                ]
+                                            ],
+                                            "objectness_score": 0.7845247983932495,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        },
+                                        {
+                                            "value": "branches",
+                                            "confidence": 0.9506533741950989,
+                                            "geometry": [
+                                                [
+                                                    0.1806640625,
+                                                    0.7954261654713115
+                                                ],
+                                                [
+                                                    0.2705078125,
+                                                    0.8272685066598361
+                                                ]
+                                            ],
+                                            "objectness_score": 0.8802116513252258,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        }
+                                    ]
+                                }
+                            ],
+                            "artefacts": []
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "filename": "images.jpeg",
+        "extracted_text": "PalieanHotTubs PELICAN \nBEAT THEC \na24 BIG - SALE TARIFFSI \nMitebouse IMITEDINVENTORE",
+        "full_details": {
+            "pages": [
+                {
+                    "page_idx": 0,
+                    "dimensions": [
+                        194,
+                        259
+                    ],
+                    "orientation": {
+                        "value": null,
+                        "confidence": null
+                    },
+                    "language": {
+                        "value": null,
+                        "confidence": null
+                    },
+                    "blocks": [
+                        {
+                            "geometry": [
+                                [
+                                    0.1953125,
+                                    0.3174734213917526
+                                ],
+                                [
+                                    0.7587890625,
+                                    0.6160347535438144
+                                ]
+                            ],
+                            "objectness_score": 0.6937786069783297,
+                            "lines": [
+                                {
+                                    "geometry": [
+                                        [
+                                            0.1953125,
+                                            0.3174734213917526
+                                        ],
+                                        [
+                                            0.732421875,
+                                            0.4674059681056701
+                                        ]
+                                    ],
+                                    "objectness_score": 0.6440790593624115,
+                                    "words": [
+                                        {
+                                            "value": "PalieanHotTubs",
+                                            "confidence": 0.24523937702178955,
+                                            "geometry": [
+                                                [
+                                                    0.1953125,
+                                                    0.3252959890463918
+                                                ],
+                                                [
+                                                    0.5830078125,
+                                                    0.4674059681056701
+                                                ]
+                                            ],
+                                            "objectness_score": 0.6906663775444031,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        },
+                                        {
+                                            "value": "PELICAN",
+                                            "confidence": 0.6654952764511108,
+                                            "geometry": [
+                                                [
+                                                    0.5986328125,
+                                                    0.3174734213917526
+                                                ],
+                                                [
+                                                    0.732421875,
+                                                    0.42829312983247425
+                                                ]
+                                            ],
+                                            "objectness_score": 0.5974917411804199,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "geometry": [
+                                        [
+                                            0.6005859375,
+                                            0.38657276900773196
+                                        ],
+                                        [
+                                            0.7587890625,
+                                            0.48956990979381443
+                                        ]
+                                    ],
+                                    "objectness_score": 0.7047859132289886,
+                                    "words": [
+                                        {
+                                            "value": "BEAT",
+                                            "confidence": 0.7899187803268433,
+                                            "geometry": [
+                                                [
+                                                    0.6005859375,
+                                                    0.4113442332474227
+                                                ],
+                                                [
+                                                    0.6806640625,
+                                                    0.48956990979381443
+                                                ]
+                                            ],
+                                            "objectness_score": 0.6703923344612122,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        },
+                                        {
+                                            "value": "THEC",
+                                            "confidence": 0.5420119166374207,
+                                            "geometry": [
+                                                [
+                                                    0.681640625,
+                                                    0.38657276900773196
+                                                ],
+                                                [
+                                                    0.7587890625,
+                                                    0.4608871617268041
+                                                ]
+                                            ],
+                                            "objectness_score": 0.7391794919967651,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "geometry": [
+                                        [
+                                            0.20703125,
+                                            0.44784954896907214
+                                        ],
+                                        [
+                                            0.744140625,
+                                            0.5677955863402062
+                                        ]
+                                    ],
+                                    "objectness_score": 0.6743958592414856,
+                                    "words": [
+                                        {
+                                            "value": "a24",
+                                            "confidence": 0.21658839285373688,
+                                            "geometry": [
+                                                [
+                                                    0.20703125,
+                                                    0.5260752255154639
+                                                ],
+                                                [
+                                                    0.3115234375,
+                                                    0.5625805412371134
+                                                ]
+                                            ],
+                                            "objectness_score": 0.6892966628074646,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        },
+                                        {
+                                            "value": "BIG",
+                                            "confidence": 0.985341489315033,
+                                            "geometry": [
+                                                [
+                                                    0.3232421875,
+                                                    0.48044358086340205
+                                                ],
+                                                [
+                                                    0.4345703125,
+                                                    0.5547579735824743
+                                                ]
+                                            ],
+                                            "objectness_score": 0.8183535933494568,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        },
+                                        {
+                                            "value": "-",
+                                            "confidence": 0.9188268780708313,
+                                            "geometry": [
+                                                [
+                                                    0.4150390625,
+                                                    0.5039112838273195
+                                                ],
+                                                [
+                                                    0.423828125,
+                                                    0.5143413740335051
+                                                ]
+                                            ],
+                                            "objectness_score": 0.5425649285316467,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        },
+                                        {
+                                            "value": "SALE",
+                                            "confidence": 0.9911788105964661,
+                                            "geometry": [
+                                                [
+                                                    0.427734375,
+                                                    0.4713172519329897
+                                                ],
+                                                [
+                                                    0.578125,
+                                                    0.5495429284793815
+                                                ]
+                                            ],
+                                            "objectness_score": 0.8237326145172119,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        },
+                                        {
+                                            "value": "TARIFFSI",
+                                            "confidence": 0.49617457389831543,
+                                            "geometry": [
+                                                [
+                                                    0.60546875,
+                                                    0.44784954896907214
+                                                ],
+                                                [
+                                                    0.744140625,
+                                                    0.5677955863402062
+                                                ]
+                                            ],
+                                            "objectness_score": 0.49803149700164795,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "geometry": [
+                                        [
+                                            0.2060546875,
+                                            0.559973018685567
+                                        ],
+                                        [
+                                            0.56640625,
+                                            0.6160347535438144
+                                        ]
+                                    ],
+                                    "objectness_score": 0.7809277176856995,
+                                    "words": [
+                                        {
+                                            "value": "Mitebouse",
+                                            "confidence": 0.6642085313796997,
+                                            "geometry": [
+                                                [
+                                                    0.2060546875,
+                                                    0.5677955863402062
+                                                ],
+                                                [
+                                                    0.3056640625,
+                                                    0.6029971407860825
+                                                ]
+                                            ],
+                                            "objectness_score": 0.7535518407821655,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        },
+                                        {
+                                            "value": "IMITEDINVENTORE",
+                                            "confidence": 0.5051712393760681,
+                                            "geometry": [
+                                                [
+                                                    0.3232421875,
+                                                    0.559973018685567
+                                                ],
+                                                [
+                                                    0.56640625,
+                                                    0.6160347535438144
+                                                ]
+                                            ],
+                                            "objectness_score": 0.8083035945892334,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        }
+                                    ]
+                                }
+                            ],
+                            "artefacts": []
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "filename": "images.jpeg",
+        "extracted_text": "PalieanHotTubs PELICAN \nBEAT THEC \na24 BIG - SALE TARIFFSI \nMitebouse IMITEDINVENTORE",
+        "full_details": {
+            "pages": [
+                {
+                    "page_idx": 0,
+                    "dimensions": [
+                        194,
+                        259
+                    ],
+                    "orientation": {
+                        "value": null,
+                        "confidence": null
+                    },
+                    "language": {
+                        "value": null,
+                        "confidence": null
+                    },
+                    "blocks": [
+                        {
+                            "geometry": [
+                                [
+                                    0.1953125,
+                                    0.3174734213917526
+                                ],
+                                [
+                                    0.7587890625,
+                                    0.6160347535438144
+                                ]
+                            ],
+                            "objectness_score": 0.6937786069783297,
+                            "lines": [
+                                {
+                                    "geometry": [
+                                        [
+                                            0.1953125,
+                                            0.3174734213917526
+                                        ],
+                                        [
+                                            0.732421875,
+                                            0.4674059681056701
+                                        ]
+                                    ],
+                                    "objectness_score": 0.6440790593624115,
+                                    "words": [
+                                        {
+                                            "value": "PalieanHotTubs",
+                                            "confidence": 0.24523937702178955,
+                                            "geometry": [
+                                                [
+                                                    0.1953125,
+                                                    0.3252959890463918
+                                                ],
+                                                [
+                                                    0.5830078125,
+                                                    0.4674059681056701
+                                                ]
+                                            ],
+                                            "objectness_score": 0.6906663775444031,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        },
+                                        {
+                                            "value": "PELICAN",
+                                            "confidence": 0.6654952764511108,
+                                            "geometry": [
+                                                [
+                                                    0.5986328125,
+                                                    0.3174734213917526
+                                                ],
+                                                [
+                                                    0.732421875,
+                                                    0.42829312983247425
+                                                ]
+                                            ],
+                                            "objectness_score": 0.5974917411804199,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "geometry": [
+                                        [
+                                            0.6005859375,
+                                            0.38657276900773196
+                                        ],
+                                        [
+                                            0.7587890625,
+                                            0.48956990979381443
+                                        ]
+                                    ],
+                                    "objectness_score": 0.7047859132289886,
+                                    "words": [
+                                        {
+                                            "value": "BEAT",
+                                            "confidence": 0.7899187803268433,
+                                            "geometry": [
+                                                [
+                                                    0.6005859375,
+                                                    0.4113442332474227
+                                                ],
+                                                [
+                                                    0.6806640625,
+                                                    0.48956990979381443
+                                                ]
+                                            ],
+                                            "objectness_score": 0.6703923344612122,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        },
+                                        {
+                                            "value": "THEC",
+                                            "confidence": 0.5420119166374207,
+                                            "geometry": [
+                                                [
+                                                    0.681640625,
+                                                    0.38657276900773196
+                                                ],
+                                                [
+                                                    0.7587890625,
+                                                    0.4608871617268041
+                                                ]
+                                            ],
+                                            "objectness_score": 0.7391794919967651,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "geometry": [
+                                        [
+                                            0.20703125,
+                                            0.44784954896907214
+                                        ],
+                                        [
+                                            0.744140625,
+                                            0.5677955863402062
+                                        ]
+                                    ],
+                                    "objectness_score": 0.6743958592414856,
+                                    "words": [
+                                        {
+                                            "value": "a24",
+                                            "confidence": 0.21658839285373688,
+                                            "geometry": [
+                                                [
+                                                    0.20703125,
+                                                    0.5260752255154639
+                                                ],
+                                                [
+                                                    0.3115234375,
+                                                    0.5625805412371134
+                                                ]
+                                            ],
+                                            "objectness_score": 0.6892966628074646,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        },
+                                        {
+                                            "value": "BIG",
+                                            "confidence": 0.985341489315033,
+                                            "geometry": [
+                                                [
+                                                    0.3232421875,
+                                                    0.48044358086340205
+                                                ],
+                                                [
+                                                    0.4345703125,
+                                                    0.5547579735824743
+                                                ]
+                                            ],
+                                            "objectness_score": 0.8183535933494568,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        },
+                                        {
+                                            "value": "-",
+                                            "confidence": 0.9188268780708313,
+                                            "geometry": [
+                                                [
+                                                    0.4150390625,
+                                                    0.5039112838273195
+                                                ],
+                                                [
+                                                    0.423828125,
+                                                    0.5143413740335051
+                                                ]
+                                            ],
+                                            "objectness_score": 0.5425649285316467,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        },
+                                        {
+                                            "value": "SALE",
+                                            "confidence": 0.9911788105964661,
+                                            "geometry": [
+                                                [
+                                                    0.427734375,
+                                                    0.4713172519329897
+                                                ],
+                                                [
+                                                    0.578125,
+                                                    0.5495429284793815
+                                                ]
+                                            ],
+                                            "objectness_score": 0.8237326145172119,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        },
+                                        {
+                                            "value": "TARIFFSI",
+                                            "confidence": 0.49617457389831543,
+                                            "geometry": [
+                                                [
+                                                    0.60546875,
+                                                    0.44784954896907214
+                                                ],
+                                                [
+                                                    0.744140625,
+                                                    0.5677955863402062
+                                                ]
+                                            ],
+                                            "objectness_score": 0.49803149700164795,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "geometry": [
+                                        [
+                                            0.2060546875,
+                                            0.559973018685567
+                                        ],
+                                        [
+                                            0.56640625,
+                                            0.6160347535438144
+                                        ]
+                                    ],
+                                    "objectness_score": 0.7809277176856995,
+                                    "words": [
+                                        {
+                                            "value": "Mitebouse",
+                                            "confidence": 0.6642085313796997,
+                                            "geometry": [
+                                                [
+                                                    0.2060546875,
+                                                    0.5677955863402062
+                                                ],
+                                                [
+                                                    0.3056640625,
+                                                    0.6029971407860825
+                                                ]
+                                            ],
+                                            "objectness_score": 0.7535518407821655,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        },
+                                        {
+                                            "value": "IMITEDINVENTORE",
+                                            "confidence": 0.5051712393760681,
+                                            "geometry": [
+                                                [
+                                                    0.3232421875,
+                                                    0.559973018685567
+                                                ],
+                                                [
+                                                    0.56640625,
+                                                    0.6160347535438144
+                                                ]
+                                            ],
+                                            "objectness_score": 0.8083035945892334,
+                                            "crop_orientation": {
+                                                "value": 0,
+                                                "confidence": null
+                                            }
+                                        }
+                                    ]
+                                }
+                            ],
+                            "artefacts": []
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]
